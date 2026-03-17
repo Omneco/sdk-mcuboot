@@ -53,6 +53,7 @@ static inline void nrf_cleanup_rtc(NRF_RTC_Type * rtc_reg)
 
 #if defined(CONFIG_NRF_GRTC_TIMER)
 
+#if 0
 /**
  * This function is temporary and should be removed once nrfx_grtc_uninit
  * no longer resets the counter - see NRFX-8487.
@@ -77,6 +78,7 @@ static inline void nrfx_grtc_uninit_no_counter_reset(void)
     }
     nrfy_grtc_int_uninit(NRF_GRTC);
 }
+#endif
 
 static inline void nrf_cleanup_grtc(void)
 {
